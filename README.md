@@ -59,19 +59,19 @@ A multi-branch WinForms inventory application using horizontal fragmentation, st
 
 ### 💼 Experience & Learning
 
-**IT Technician / Full-stack Support — Smart Trust Consulting and Investment Co., Ltd**  
+**IT Technician / Full-stack Support — [Smart Trust Consulting and Investment Co., Ltd](https://smarttrust.vn/)**  
 *Nov 2026 – Present | Ho Chi Minh City, Vietnam*  
 - Manage company domains, DNS, hosting/VPS, Lark Workspace, and office IT infrastructure (hardware, network, and troubleshooting).
 - Gather requirements, ideate, design, develop, and deploy websites and internal web applications for clients and internal teams—including building an internal HR & Admin management system.
 - Support software testing and coordinate back-office preparation for iOS/Android app store deployments (D-U-N-S, Apple Developer, Google Play).
 
-**ASP.NET Core Back-end Intern — S3WORK Technology Co., Ltd**  
+**ASP.NET Core Back-end Intern — [S3WORK Technology Co., Ltd](https://s3work.vn/)**  
 *Jan 2025 – Sep 2025 | Ho Chi Minh City, Vietnam*  
 - Developed and maintained back-end modules for a retail management system using C#, ASP.NET Core, and SQL Server.
 - Built RESTful APIs and implemented data persistence layers with Entity Framework Core.
 - Collaborated with the team on debugging, testing, and delivering scheduled features via Git workflows and code reviews.
 
-**Software Engineering — Posts and Telecommunications Institute of Technology (PTIT HCM)**  
+**Software Engineering — [Posts and Telecommunications Institute of Technology (PTIT HCM)](https://ptithcm.edu.vn/)**  
 *Oct 2021 – Present | Ho Chi Minh City, Vietnam*  
 - Focused on back-end architecture, relational databases, and full-stack web development.
 - Achieved English proficiency certification (**TOEIC LR 670**).

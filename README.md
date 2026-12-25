@@ -57,18 +57,29 @@ A multi-branch WinForms inventory application using horizontal fragmentation, st
 
 ---
 
-### 💼 Experience
+### 💼 Experience & Learning
 
 **IT Technician / Full-stack Support — Smart Trust Consulting and Investment Co., Ltd**  
 *Nov 2026 – Present | Ho Chi Minh City, Vietnam*  
-- Manage company domains, DNS, hosting/VPS, Lark Workspace, and office IT infrastructure.
-- Gather requirements, design, develop, and deploy websites and internal web applications (including an internal HR & Admin management system).
+- Manage company domains, DNS, hosting/VPS, Lark Workspace, and office IT infrastructure (hardware, network, and troubleshooting).
+- Gather requirements, ideate, design, develop, and deploy websites and internal web applications for clients and internal teams—including building an internal HR & Admin management system.
 - Support software testing and coordinate back-office preparation for iOS/Android app store deployments (D-U-N-S, Apple Developer, Google Play).
 
 **ASP.NET Core Back-end Intern — S3WORK Technology Co., Ltd**  
 *Jan 2025 – Sep 2025 | Ho Chi Minh City, Vietnam*  
-- Developed and maintained back-end modules and RESTful APIs for a retail management system using C#, ASP.NET Core, and SQL Server.
-- Implemented data persistence layers with Entity Framework Core and collaborated via Git workflows and code reviews.
+- Developed and maintained back-end modules for a retail management system using C#, ASP.NET Core, and SQL Server.
+- Built RESTful APIs and implemented data persistence layers with Entity Framework Core.
+- Collaborated with the team on debugging, testing, and delivering scheduled features via Git workflows and code reviews.
+
+**Software Engineering — Posts and Telecommunications Institute of Technology (PTIT HCM)**  
+*Oct 2021 – Present | Ho Chi Minh City, Vietnam*  
+- Focused on back-end architecture, relational databases, and full-stack web development.
+- Achieved English proficiency certification (**TOEIC LR 670**).
+
+**Continuous Learning**  
+*Ongoing*  
+- Practice Java Data Structures & Algorithms on LeetCode using IntelliJ IDEA and JUnit tests (no inline AI autocompletion).
+- Continuously refine full-stack system design, API optimization, and cloud deployment skills.
 
 ---
 

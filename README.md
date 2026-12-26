@@ -72,7 +72,7 @@ A multi-branch WinForms inventory application using horizontal fragmentation, st
 - Collaborated with the team on debugging, testing, and delivering scheduled features via Git workflows and code reviews.
 
 **Software Engineering — [Posts and Telecommunications Institute of Technology (PTIT HCM)](https://ptithcm.edu.vn/)**  
-*Oct 2021 – Present | Ho Chi Minh City, Vietnam*  
+*Sep 2021 – Present | Ho Chi Minh City, Vietnam*  
 - Focused on back-end architecture, relational databases, and full-stack web development.
 - Achieved English proficiency certification (**TOEIC LR 670**).
 

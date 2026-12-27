@@ -42,7 +42,7 @@ Currently, I work on IT infrastructure and internal web application development 
 ### 🔥 Featured Projects
 
 #### 📊 [Wealth Management Platform (Cloud-Native)](https://github.com/nnthienphuc/Wealth_Management_Platform)
-Live App: [app.nnthienphuc.me](https://app.nnthienphuc.me)  
+Live App: [app.nnthienphuc.com](https://app.nnthienphuc.com)  
 A full-stack multi-currency investment tracking platform for equities and crypto with automated fee/tax calculations, segregated VND/USD realized PnL reporting, delayed market quotes, and privacy masking.
 - **Tech:** C#, ASP.NET Core Web API, EF Core, React (Vite), TailwindCSS, Azure SQL, Azure Blob Storage, Docker, Render, Vercel.
 - **Highlights:** Per-user data isolation, background price-fetching workers, JWT authentication, Google OAuth, and SendGrid email flows.
